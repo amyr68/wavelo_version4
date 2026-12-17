@@ -1,0 +1,6 @@
+{
+  "name": "Helder — Product Launch",
+  "description": "Minimalist bilingual (English & Dutch) product showcase and brand launch site in Wave Blue and Dawn Ash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
